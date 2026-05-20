@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dictionary App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="card">
+      <h1>Dictionary App</h1>
+      <p>Enter a word and get the first definition from the free dictionary API.</p>
+      <div class="search-row">
+        <input id="wordInput" type="text" placeholder="Type a word..." aria-label="Word to look up" />
+        <button id="searchBtn">Search</button>
+      </div>
+      <div id="status" class="status">Start by entering a word above.</div>
+      <div id="result" class="result hidden">
+        <h2 id="wordTitle"></h2>
+        <p><strong>Part of Speech:</strong> <span id="wordSpeech"></span></p>
+        <p><strong>Meaning:</strong> <span id="wordDefinition"></span></p>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
